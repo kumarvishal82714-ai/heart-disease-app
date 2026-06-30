@@ -1,0 +1,9 @@
+{
+  "accuracy": 75.5,
+  "precision": 85.63,
+  "recall": 85.12,
+  "f1_score": 85.37,
+  "roc_auc": 60.84,
+  "n_train": 800,
+  "n_test": 200
+}
